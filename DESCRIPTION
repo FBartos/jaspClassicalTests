@@ -18,11 +18,13 @@ Imports:
     jaspGraphs,
     jaspTTests
 Suggests:
+    jaspTools (>= 0.21.0.9000),
     testthat
 Remotes: 
     jasp-stats/jaspBase,
     jasp-stats/jaspGraphs,
     jasp-stats/jaspTTests,
     jasp-stats/jaspFrequencies,
+    jasp-stats/jaspTools,
     jasp-stats/jaspRegression
 Config/roxygen2/version: 8.1.0
